@@ -1,0 +1,7 @@
+{
+  "name": "Amit's AI Assistant",
+  "description": "A personalized voice-controlled assistant for Amit with simulated system controls.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
